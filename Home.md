@@ -33,7 +33,7 @@ Welcome to the reverse_shell wiki!
 
 ![](https://raw.githubusercontent.com/circinusX1/reverse_shell/master/r-sh7.png)
 
-### When you finish type exit, the close the window. 
+### When you finish type 'exit' and close the terminal window. 
 
 ![](https://raw.githubusercontent.com/circinusX1/reverse_shell/master/rsh-8.png)
 
