@@ -29,9 +29,13 @@ Welcome to the reverse_shell wiki!
 
 ![](https://raw.githubusercontent.com/circinusX1/reverse_shell/master/r-sh6.png)
 
-### Next your Linux username
+### Next your Linux: username and then when ssh opens your system will ask for the Linux password.
 
+![](https://raw.githubusercontent.com/circinusX1/reverse_shell/master/r-sh7.png)
 
+### When you finish type exit, the close the window. 
+
+![](https://raw.githubusercontent.com/circinusX1/reverse_shell/master/rsh-8.png)
 
 
 
